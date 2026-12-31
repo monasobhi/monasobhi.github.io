@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mona Sobhi | Storage, hydrogen and energy systems</title>
+<meta name="description" content="Mona Sobhi studies how energy storage and hydrogen work with variable renewable power. PhD applicant for August 2027.">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:17px/1.6 Outfit,sans-serif;color:#10243a;background:#f6faf9}
+.w{max-width:960px;margin:auto;padding:0 20px}a{color:#077a6d}h1,h2,h3{line-height:1.12;margin:0 0 12px}h2{font-size:clamp(28px,5vw,40px);font-weight:800}
+nav{position:sticky;top:0;background:#071d33;z-index:2}nav .w{display:flex;gap:20px;padding-top:12px;padding-bottom:12px;overflow-x:auto;white-space:nowrap}nav a{color:#fff;text-decoration:none}
+header{background:radial-gradient(circle at 80% 20%,#0e5a66,#071d33 65%);color:#fff;padding:40px 0}
+.hero{display:flex;gap:28px;align-items:center;flex-wrap:wrap}.face{width:150px;height:150px;border-radius:50%;border:4px solid #5ff2d2;display:grid;place-items:center;font-size:48px;font-weight:800;overflow:hidden;flex:none}.face img{width:100%;height:100%;object-fit:cover;grid-area:1/1}.face span{grid-area:1/1}
+h1{font-size:clamp(44px,10vw,76px);font-weight:800}.intro{flex:1;min-width:250px}.intro p{font-size:21px;margin:0;max-width:30em}
+.btn{display:inline-block;margin:18px 10px 0 0;padding:10px 20px;border-radius:30px;border:2px solid #5ff2d2;color:#fff;text-decoration:none;font-weight:600}.btn.f{background:#5ff2d2;color:#071d33}
+svg{display:block;width:100%;height:auto}.scene{margin-top:30px}.rot{animation:r 6s linear infinite;transform-origin:80px 70px}@keyframes r{to{transform:rotate(360deg)}}
+.flow{stroke-dasharray:8 8;animation:f 1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}@media(prefers-reduced-motion:reduce){.rot,.flow{animation:none}}
+section{padding:60px 0}.dark{background:#071d33;color:#fff}
+.tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:22px 0}.tabs button{font:600 17px Outfit,sans-serif;text-align:left;padding:16px;border-radius:14px;border:2px solid #cfe3df;background:#fff;color:#10243a;cursor:pointer}.tabs button[aria-pressed=true]{background:#077a6d;border-color:#077a6d;color:#fff}
+.panel{background:#fff;border-radius:18px;padding:24px;box-shadow:0 10px 30px #071d3318;color:#10243a}.panel h3{font-size:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}.card{background:#fff;border-radius:18px;overflow:hidden;border:1px solid #dbe9e6}.card div{padding:18px}.card svg{background:#dff5ef;height:100px}
+.dark .card{background:#0e2c49;border-color:#1d466b}
+.line{border-left:3px solid #077a6d;padding-left:22px}.line p{margin:0 0 22px}
+input{width:100%;accent-color:#077a6d}
+</style></head><body>
+<nav><div class="w"><a href="#vision">Vision</a><a href="#questions">Research path</a><a href="#work">Projects</a><a href="#path">Background</a><a href="#contact">Contact</a></div></nav>
+<header><div class="w"><div class="hero"><div class="face"><span>MS</span><img src="photo.jpg" alt="Portrait of Mona Sobhi" onerror="this.remove()"></div>
+<div class="intro"><h1>Mona Sobhi</h1><p>Mechanical engineer connecting <b>how energy equipment behaves</b> with <b>what an energy system should do</b>.</p><a class="btn f" href="cv.pdf">Download CV</a><a class="btn" href="mailto:monasobhi0913@gmail.com">Email me</a></div></div>
+<svg class="scene" viewBox="0 0 700 180" role="img" aria-label="Wind power flows to an electrolyser, hydrogen storage and the grid">
+<g fill="none" stroke="#5ff2d2" stroke-width="3"><path class="flow" d="M100 135H230M330 135H450M540 135H610"/><path d="M80 70V160"/><rect x="230" y="100" width="100" height="60" rx="10"/><rect x="450" y="75" width="90" height="85" rx="45"/><path d="M610 160V100l28 20v-20l28 20v40z"/></g>
+<g class="rot" stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M80 70V20M80 70l43 25M80 70L37 95"/></g>
+<g fill="#fff" font-size="17" text-anchor="middle"><text x="80" y="178">Wind</text><text x="280" y="137">H₂O → H₂</text><text x="280" y="178">Electrolyser</text><text x="495" y="178">Storage</text><text x="638" y="178">Demand</text></g></svg></div></header>
+<section id="vision"><div class="w"><h2>My research vision</h2><p style="font-size:22px;max-width:36em">Renewable power changes by the minute. I want to understand how heat and physical limits shape what electrolysers and storage can really deliver, and use that to make better system decisions.</p></div></section>
+<section id="questions" style="padding-top:0"><div class="w"><h2>From component to system</h2><p>Select a level to see the question and my starting point.</p><div class="tabs"></div><div class="panel" aria-live="polite"></div>
+<div class="panel" style="margin-top:18px"><h3>Try it: can equipment keep up with the wind?</h3><svg viewBox="0 0 600 180" role="img" aria-label="Available power and delayed equipment response"><polyline id="p" fill="none" stroke="#a9bac8" stroke-width="3"/><polyline id="q" fill="none" stroke="#077a6d" stroke-width="5"/></svg><label for="s">Make the response slower</label><input id="s" type="range" min="1" max="20" value="4"><small>Grey is available power, green is the equipment. Invented data and a simple delay, for illustration only.</small></div></div></section>
+<section id="work" class="dark"><div class="w"><h2>Projects</h2><div class="grid"></div></div></section>
+<section id="path"><div class="w"><h2>Background</h2><div class="line">
+<p><b>2024 to present · KTH Royal Institute of Technology</b><br>MSc Sustainable Energy Engineering. First year completed (60 credits); on approved leave.</p>
+<p><b>2025 · KTH Centre X</b><br>Student research assistant on a Volvo-funded steel machining study.</p>
+<p><b>2023 to 2024 · MECHANICAB</b><br>Mechanical design engineer: more than 15 valves and components.</p>
+<p><b>2019 to 2023 · Gazi University</b><br>BSc Mechanical Engineering, Türkiye Scholarships full merit award.</p></div>
+<p><b>Tools:</b> Python, Excel techno-economic modelling, GEP Explorer, SOLIDWORKS, AutoCAD.<br><b>Languages:</b> Azerbaijani, Persian, Turkish, English.</p></div></section>
+<section id="contact" class="dark"><div class="w"><h2>Let’s talk</h2><p>I am applying for PhD study starting in August 2027.</p><a class="btn f" href="mailto:monasobhi0913@gmail.com">monasobhi0913@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/mona-sobhi-6a151a258">LinkedIn</a><a class="btn" href="cv.pdf">CV</a></div></section>
+<script>
+const L=[['Component','How fast can an electrolyser follow?','How do heat transfer and thermal inertia limit flexible operation?','Thermodynamics and heat transfer from mechanical engineering. Electrochemistry is what I plan to learn next.'],
+['Storage','When should a store charge or discharge?','How does operation change efficiency and value?','Storage modelling and techno-economic optimisation for a wind farm with compressed air storage.'],
+['System','Which mix of technologies works best?','How do equipment limits change a planning result?','Electricity system studies for ROPA Europa and Tanzania, and a resource study in Oman.']];
+const T=document.querySelector('.tabs'),P=document.querySelector('.panel');
+function show(n){[...T.children].forEach((b,i)=>b.setAttribute('aria-pressed',i==n));P.innerHTML=`<h3>${L[n][1]}</h3><p><b>Question:</b> ${L[n][2]}</p><p><b>My starting point:</b> ${L[n][3]}</p>`}
+L.forEach((l,i)=>{const b=document.createElement('button');b.textContent=l[0];b.onclick=()=>show(i);T.append(b)});show(0);
+const I={air:'M20 70h60V35H20zM80 52h50M130 30h90a22 22 0 010 44h-90a22 22 0 010-44',h2:'M40 75q-25-35 0-55q25 20 0 55M90 75h60l-12-35h-60zM175 75V20l30 18',grid:'M30 80L55 20l25 60M40 55h30M80 40h90M170 80l25-60 25 60',sun:'M60 50a20 20 0 1040 0a20 20 0 10-40 0M80 15v8M80 77v8M45 50h8M107 50h8M140 70l30-35 25 20 25-30',city:'M25 80V40h35v40M75 80V20h35v60M125 80V50h35v30M10 80h230',data:'M20 80V15M20 80h210M35 65l35-12 30 5 40-30 35 8 40-25'};
+[['air','Compressed air storage for a wind farm','KTH group project, 2025. Storage modelling and techno-economic optimisation for Munkedal, Sweden.'],['h2','Renewable energy park, Oman','Climate, land, energy and water analysis of wind, solar, green hydrogen and desalination.'],['grid','ROPA Europa to 2050','Net-zero pathway comparing technology mixes, storage needs and policy options.'],['sun','Electricity access, Tanzania','Cost comparison of grid extension and off-grid solar for access by 2030.'],['city','Smart and Sustainable Kigali','First place. Energy, mobility and ICT strategies for three districts.'],['data','Steel machining data','Research assistant work: processing and assessing ten years of experimental data.']].forEach(c=>document.querySelector('.grid').insertAdjacentHTML('beforeend',`<article class="card"><svg viewBox="0 0 250 100" aria-hidden="true"><path d="${I[c[0]]}" fill="none" stroke="#077a6d" stroke-width="4" stroke-linejoin="round"/></svg><div><h3>${c[1]}</h3><p>${c[2]}</p></div></article>`));
+const x=[...Array(61)].map((_,i)=>90+45*Math.sin(i/4)+30*Math.sin(i/1.7));
+function draw(){let y=x[0];const pt=a=>a.map((v,i)=>i*10+','+(180-v)).join(' ');p.setAttribute('points',pt(x));q.setAttribute('points',pt(x.map(v=>y+=(v-y)/s.value)))}
+s.oninput=draw;draw();
+</script></body></html>

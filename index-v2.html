@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mona Sobhi | Mechanical Engineering &amp; Energy Systems</title>
+  <meta name="description" content="Mona Sobhi — Mechanical engineer working on energy systems modelling, long-duration storage, and techno-economic analysis." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8f7f3;
+      --paper: #ffffff;
+      --ink: #1a242f;
+      --muted: #52606d;
+      --rule: #e2e0d8;
+      --accent: #1b5e63;
+      --accent-soft: #eaf2f2;
+      --warm: #9a5b25;
+      --max: 920px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(27, 94, 99, 0.25);
+      transition: border-color 0.15s ease;
+    }
+    a:hover { border-bottom-color: var(--accent); }
+
+    .container {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(248, 247, 243, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--rule);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 58px;
+    }
+    .brand {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: var(--ink);
+      border: none;
+    }
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-size: 0.9rem;
+    }
+    .nav-links a {
+      color: var(--muted);
+      border: none;
+    }
+    .nav-links a:hover { color: var(--accent); }
+
+    header {
+      padding: 56px 0 42px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 148px;
+      gap: 36px;
+      align-items: center;
+    }
+    .kicker {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--warm);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: clamp(2.1rem, 4vw, 2.85rem);
+      line-height: 1.12;
+      margin: 0 0 14px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+    }
+    .lead {
+      font-size: 1.04rem;
+      color: var(--muted);
+      max-width: 60ch;
+      margin: 0 0 22px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 9px 16px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      border: 1px solid var(--rule);
+      background: var(--paper);
+      color: var(--ink);
+    }
+    .btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover {
+      background: #144a4e;
+      color: #ffffff;
+    }
+
+    .photo-box {
+      width: 148px;
+      height: 148px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--rule);
+      background: var(--accent-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    section {
+      padding: 44px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    section:last-of-type { border-bottom: none; }
+    h2 {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin: 0 0 8px;
+      letter-spacing: -0.01em;
+    }
+    .section-note {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0 0 22px;
+      max-width: 65ch;
+    }
+
+    .layers {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .layer-btn {
+      text-align: left;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 18px 18px 16px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      font-family: inherit;
+    }
+    .layer-btn:hover { border-color: var(--accent); }
+    .layer-btn.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .layer-num {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .layer-title {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--ink);
+      display: block;
+      margin-bottom: 4px;
+    }
+    .layer-sub {
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: block;
+    }
+    .layer-panel {
+      margin-top: 14px;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 18px 22px;
+    }
+    .layer-panel h3 {
+      margin: 0 0 6px;
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+    .layer-panel p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .chip {
+      background: transparent;
+      border: 1px solid var(--rule);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .chip:hover { border-color: var(--accent); color: var(--accent); }
+    .chip.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #fff;
+    }
+
+    .entry {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 20px 22px;
+      margin-bottom: 12px;
+    }
+    .entry-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .entry-title {
+      font-weight: 600;
+      font-size: 1.02rem;
+      color: var(--ink);
+    }
+    .entry-date {
+      font-size: 0.85rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .entry-org {
+      font-size: 0.9rem;
+      color: var(--accent);
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+    .entry p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+    .edu-item {
+      padding-bottom: 16px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .edu-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .edu-deg { font-weight: 600; font-size: 0.98rem; }
+    .edu-meta { font-size: 0.88rem; color: var(--muted); margin: 2px 0 6px; }
+    .edu-desc { font-size: 0.92rem; color: var(--muted); margin: 0; }
+
+    .skill-group { margin-bottom: 14px; }
+    .skill-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--warm);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .skill-text {
+      font-size: 0.93rem;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    footer {
+      border-top: 1px solid var(--rule);
+      padding: 28px 0 40px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .foot-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 720px) {
+      .hero { grid-template-columns: 1fr; gap: 22px; }
+      .photo-box { width: 112px; height: 112px; order: -1; }
+      .layers { grid-template-columns: 1fr; }
+      .two-col { grid-template-columns: 1fr; }
+      .nav-links { gap: 14px; font-size: 0.85rem; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a class="brand" href="#top">Mona Sobhi</a>
+      <div class="nav-links">
+        <a href="#research">Research</a>
+        <a href="#projects">Work</a>
+        <a href="#background">Background</a>
+        <a href="cv.html">CV</a>
+      </div>
+    </div>
+  </nav>
+
+  <header id="top">
+    <div class="container hero">
+      <div>
+        <div class="kicker">Mechanical Engineer &middot; Energy Systems Modelling</div>
+        <h1>Mona Sobhi</h1>
+        <p class="lead">
+          I work on the modelling side of energy systems—connecting how storage and conversion technologies behave thermally with what they are worth once placed inside a variable renewable grid.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="cv.pdf" download>Download CV (PDF)</a>
+          <a class="btn" href="mailto:monasobhi0913@gmail.com">monasobhi0913@gmail.com</a>
+          <a class="btn" href="https://www.linkedin.com/in/mona-sobhi-6a151a258" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="photo-box" aria-label="Portrait of Mona Sobhi">
+        <img src="photo.jpg" alt="Mona Sobhi" onerror="this.style.display='none'; this.parentElement.textContent='MS';" />
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="research">
+      <h2>Research Interests</h2>
+      <p class="section-note">
+        My projects keep returning to the gap between physical component limits and system-level decisions. Select a layer below to see how my work connects across scales.
+      </p>
+      <div class="layers" role="tablist" aria-label="Research layers">
+        <button class="layer-btn active" role="tab" aria-selected="true" data-key="component">
+          <span class="layer-num">01 &middot; Device</span>
+          <span class="layer-title">Thermal &amp; Physical Limits</span>
+          <span class="layer-sub">Efficiency ceilings and inertia</span>
+        </button>
+        <button class="layer-btn" role="tab" aria-selected="false" data-key="operation">
+          <span class="layer-num">02 &middot; Control</span>
+          <span class="layer-title">Operational Strategy</span>
+          <span class="layer-sub">Charging, ramping, and feasibility</span>
+        </button>
+        <button class="layer-btn" role="tab" aria-selected="false" data-key="system">
+          <span class="layer-num">03 &middot; Value</span>
+          <span class="layer-title">Techno-Economic Planning</span>
+          <span class="layer-sub">Cost, trade-offs, and policy</span>
+        </button>
+      </div>
+      <div class="layer-panel" id="layer-panel">
+        <h3>Thermal &amp; Physical Limits</h3>
+        <p>In my KTH assessment of adiabatic compressed air energy storage (A-CAES), how heat of compression is managed sets the round-trip efficiency ceiling before economics are even calculated. Grounded in thermodynamics and heat transfer from my mechanical engineering degree.</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Projects &amp; Experience</h2>
+      <div class="filters" aria-label="Filter projects">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="systems">Storage &amp; Energy Systems</button>
+        <button class="chip" data-filter="engineering">Data &amp; Mechanical Design</button>
+      </div>
+
+      <article class="entry" data-cat="systems">
+        <div class="entry-head">
+          <span class="entry-title">Techno-economic assessment of wind generation with adiabatic CAES</span>
+          <span class="entry-date">Jan &ndash; Jun 2025</span>
+        </div>
+        <div class="entry-org">KTH Royal Institute of Technology &middot; Munkedal wind farm</div>
+        <p>Modelled adiabatic compressed air energy storage against intermittent wind output to evaluate both system reliability and revenue. Focused on storage modelling and techno-economic optimisation.</p>
+      </article>
+
+      <article class="entry" data-cat="engineering">
+        <div class="entry-head">
+          <span class="entry-title">Student Research Assistant (Volvo-funded machining project)</span>
+          <span class="entry-date">May &ndash; Nov 2025</span>
+        </div>
+        <div class="entry-org">KTH Centre X, Stockholm</div>
+        <p>Processed multi-year experimental datasets on the machining performance of a new steel grade, verifying measurement conditions and identifying which comparisons the historical records could reliably support.</p>
+      </article>
+
+      <article class="entry" data-cat="systems">
+        <div class="entry-head">
+          <span class="entry-title">Smart and Sustainable Kigali &mdash; 1st Place</span>
+          <span class="entry-date">Jan &ndash; Sep 2025</span>
+        </div>
+        <div class="entry-org">KTH International Energy Management Challenge (150+ students)</div>
+        <p>Developed integrated smart energy, mobility, and ICT strategies for three districts in Kigali, Rwanda. Awarded first place at the closing stakeholder presentation.</p>
+      </article>
+
+      <article class="entry" data-cat="systems">
+        <div class="entry-head">
+          <span class="entry-title">CLEWs nexus analysis for a renewable energy park</span>
+          <span class="entry-date">Nov 2024 &ndash; Jan 2025</span>
+        </div>
+        <div class="entry-org">KTH &middot; Oman case study</div>
+        <p>Ran a climate-land-energy-water assessment for a proposed park combining onshore wind, solar, green hydrogen, and desalination, evaluating emissions and water supply trade-offs jointly.</p>
+      </article>
+
+      <article class="entry" data-cat="systems">
+        <div class="entry-head">
+          <span class="entry-title">Long-term planning of the ROPA Europa electricity system</span>
+          <span class="entry-date">Oct &ndash; Nov 2024</span>
+        </div>
+        <div class="entry-org">KTH &middot; Course MJ2508</div>
+        <p>Modelled a net-zero-aligned pathway to 2050, testing how renewable technology mixes, storage needs, and policy levers interact under EU climate targets.</p>
+      </article>
+
+      <article class="entry" data-cat="systems">
+        <div class="entry-head">
+          <span class="entry-title">Electricity access strategy for Tanzania (SDG 7)</span>
+          <span class="entry-date">Aug &ndash; Sep 2024</span>
+        </div>
+        <div class="entry-org">KTH &middot; Global Electrification Platform</div>
+        <p>Compared grid extension against off-grid solar for universal access by 2030, evaluating cost accounting and uncertainty across pathways.</p>
+      </article>
+
+      <article class="entry" data-cat="engineering">
+        <div class="entry-head">
+          <span class="entry-title">Mechanical Design Engineer</span>
+          <span class="entry-date">Oct 2023 &ndash; Jul 2024</span>
+        </div>
+        <div class="entry-org">MECHANICAB Co.</div>
+        <p>Designed more than 15 industrial valves and mechanical components in SOLIDWORKS and AutoCAD. Performed cost estimation and feasibility studies identifying 20&ndash;30% in potential manufacturing savings.</p>
+      </article>
+    </section>
+
+    <section id="background">
+      <h2>Education &amp; Skills</h2>
+      <div class="two-col">
+        <div>
+          <div class="edu-item">
+            <div class="edu-deg">MSc, Sustainable Energy Engineering</div>
+            <div class="edu-meta">KTH Royal Institute of Technology &middot; Aug 2024 &ndash; present</div>
+            <p class="edu-desc">60 credits completed (taught and examined in English); currently on KTH-approved leave of study. Coursework includes applied heat and power, district heating and cooling, energy systems modelling, and sustainable power generation.</p>
+          </div>
+          <div class="edu-item">
+            <div class="edu-deg">BSc, Mechanical Engineering</div>
+            <div class="edu-meta">Gazi University, Ankara &middot; 2019 &ndash; 2023</div>
+            <p class="edu-desc">GPA: 3.15 / 4.00. Türkiye Scholarships (YTB) full merit scholarship. Core coursework in Thermodynamics I &amp; II and Heat Transfer.</p>
+          </div>
+        </div>
+        <div>
+          <div class="skill-group">
+            <div class="skill-label">Modelling &amp; Analysis</div>
+            <p class="skill-text">Python (data analysis, simulation), techno-economic modelling in Excel, GEP Explorer</p>
+          </div>
+          <div class="skill-group">
+            <div class="skill-label">Engineering Design</div>
+            <p class="skill-text">SOLIDWORKS, AutoCAD, Inventor, CATIA, 3ds Max</p>
+          </div>
+          <div class="skill-group">
+            <div class="skill-label">Domain Focus</div>
+            <p class="skill-text">Thermal and long-duration energy storage, renewable heat and power integration, district heating and cooling, feasibility analysis</p>
+          </div>
+          <div class="skill-group">
+            <div class="skill-label">Languages</div>
+            <p class="skill-text">Azerbaijani (mother tongue), Persian (native), Turkish (native), English (professional working proficiency)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot-inner">
+      <span>Mona Sobhi</span>
+      <span><a href="cv.html">Printable Web CV</a> &middot; <a href="cv.pdf" download>PDF CV</a></span>
+    </div>
+  </footer>
+
+  <script>
+    const layerData = {
+      component: {
+        title: "Thermal & Physical Limits",
+        body: "In my KTH assessment of adiabatic compressed air energy storage (A-CAES), how heat of compression is managed sets the round-trip efficiency ceiling before economics are even calculated. Grounded in thermodynamics and heat transfer from my mechanical engineering degree."
+      },
+      operation: {
+        title: "Operational Strategy",
+        body: "Storage stops being a question of capacity once you look at real dispatch. Revenue and reliability depend on when a system charges, ramps, and discharges under variable renewable generation."
+      },
+      system: {
+        title: "Techno-Economic Planning",
+        body: "Through the Oman CLEWs nexus study, ROPA Europa 2050 pathways, and Tanzania SDG 7 planning, I evaluated how technology mixes, resource constraints, and policy levers interact under uncertainty."
+      }
+    };
+
+    document.querySelectorAll(".layer-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".layer-btn").forEach(b => {
+          b.classList.remove("active");
+          b.setAttribute("aria-selected", "false");
+        });
+        btn.classList.add("active");
+        btn.setAttribute("aria-selected", "true");
+        const item = layerData[btn.dataset.key];
+        document.getElementById("layer-panel").innerHTML =
+          `<h3>${item.title}</h3><p>${item.body}</p>`;
+      });
+    });
+
+    document.querySelectorAll(".chip").forEach(chip => {
+      chip.addEventListener("click", () => {
+        document.querySelectorAll(".chip").forEach(c => c.classList.remove("active"));
+        chip.classList.add("active");
+        const filter = chip.dataset.filter;
+        document.querySelectorAll(".entry").forEach(entry => {
+          entry.style.display = (filter === "all" || entry.dataset.cat === filter) ? "block" : "none";
+        });
+      });
+    });
+  </script>
+</body>
+</html>
